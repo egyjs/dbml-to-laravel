@@ -21,3 +21,7 @@
 
 # Normalize line endings (Pint enforces LF)
 * text=auto eol=lf
+
+# Bundled DBML parser runtime, not our source. Keep GitHub/Packagist
+# language detection on the PHP package instead of this 17 MB bundle.
+/bin/parse-dbml.runtime.cjs linguist-vendored
